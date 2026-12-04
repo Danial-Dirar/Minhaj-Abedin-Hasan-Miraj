@@ -2,7 +2,8 @@
 
 import { MotionConfig } from "framer-motion";
 import Lenis from "lenis";
-import { useEffect, useRef } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
 
 /** framer-motion follows the visitor's reduced-motion setting everywhere. */
 export function Motion({ children }: { children: React.ReactNode }) {
@@ -147,5 +148,115 @@ export function Cursor() {
     <div className="ring-cursor" ref={ring} aria-hidden="true">
       <span>View</span>
     </div>
+  );
+}
+
+const scrollToY = (y: number, immediate = false) => {
+  if (window.__lenis) window.__lenis.scrollTo(y, { immediate, duration: 1.2 });
+  else window.scrollTo({ top: y, behavior: immediate ? "instant" : "smooth" });
+};
+
+/**
+ * Floating back button, bottom left.
+ * Home: after a jump through the menu (or any in-page link) it returns to where you were;
+ *       with nothing to undo it becomes "Top" once you have scrolled down.
+ * Case study: goes back to the exact spot in the work grid you came from.
+ */
+export function BackButton() {
+  const path = usePathname();
+  const router = useRouter();
+  const isHome = path === "/";
+  const stack = useRef<number[]>([]);
+  const [mode, setMode] = useState<"none" | "back" | "top">("none");
+
+  useEffect(() => {
+    if (!isHome) return;
+    stack.current = [];
+    const update = () => setMode(stack.current.length ? "back" : scrollY > 900 ? "top" : "none");
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as Element).closest("a");
+      const href = a?.getAttribute("href") ?? "";
+      if (href.startsWith("/work/")) {
+        // Leaving for a case study: remember where we were.
+        try {
+          sessionStorage.setItem("home-y", String(Math.round(scrollY)));
+        } catch {}
+        return;
+      }
+      if (!href.startsWith("#") || a?.closest(".backbtn")) return;
+      const el = document.getElementById(href.slice(1));
+      if (!el) return;
+      const target = el.getBoundingClientRect().top + scrollY;
+      if (Math.abs(target - scrollY) > 400) {
+        stack.current.push(scrollY);
+        update();
+      }
+    };
+    document.addEventListener("click", onClick, true);
+    addEventListener("scroll", update, { passive: true });
+    const id = requestAnimationFrame(() => {
+      // Returning from a case study via the back button: restore the grid position.
+      try {
+        const y = sessionStorage.getItem("home-restore");
+        if (y) {
+          sessionStorage.removeItem("home-restore");
+          // Lenis still holds the previous page's height after client navigation: re-measure,
+          // jump, and try once more after images and the grid have laid out.
+          const target = Number(y);
+          const jump = () => {
+            window.__lenis?.resize();
+            scrollToY(target, true);
+          };
+          jump();
+          setTimeout(() => Math.abs(scrollY - target) > 40 && jump(), 350);
+        }
+      } catch {}
+      update();
+    });
+    return () => {
+      cancelAnimationFrame(id);
+      document.removeEventListener("click", onClick, true);
+      removeEventListener("scroll", update);
+    };
+  }, [isHome]);
+
+  const current = isHome ? mode : "back";
+  const go = () => {
+    if (!isHome) {
+      let y: string | null = null;
+      try {
+        y = sessionStorage.getItem("home-y");
+        if (y) sessionStorage.setItem("home-restore", y);
+      } catch {}
+      if (y) router.push("/");
+      else router.push("/#work");
+      return;
+    }
+    const y = stack.current.pop();
+    scrollToY(y ?? 0);
+    setMode(stack.current.length ? "back" : "none");
+  };
+
+  const up = current === "top";
+  const label = up ? "Top" : "Back";
+  return (
+    <button
+      type="button"
+      className={`backbtn${current !== "none" ? " is-shown" : ""}`}
+      onClick={go}
+      aria-label={up ? "Back to top" : isHome ? "Back to where you were" : "Back to the work"}
+      inert={current === "none"}
+    >
+      <span className="backbtn__ico" aria-hidden="true">
+        {[0, 1].map((k) => (
+          <svg key={k} viewBox="0 0 16 16" fill="none" style={up ? { rotate: "90deg" } : undefined}>
+            <path d="M13 8H3m4-4L3 8l4 4" stroke="currentColor" strokeWidth="1.6" />
+          </svg>
+        ))}
+      </span>
+      <span className="backbtn__lbl" aria-hidden="true">
+        {label}
+      </span>
+    </button>
   );
 }

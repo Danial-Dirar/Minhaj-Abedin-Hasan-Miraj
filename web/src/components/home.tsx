@@ -46,11 +46,25 @@ const NAV = [
   ["contact", "Contact"],
 ] as const;
 
-function Nav() {
+/**
+ * The pill menu. In the hero it sits in place; `floating` renders a fixed copy that
+ * slides down once the hero has scrolled away, so the menu is always one click away.
+ */
+function Nav({ floating = false }: { floating?: boolean }) {
   const navRef = useRef<HTMLElement>(null);
   const glide = useRef<HTMLSpanElement>(null);
   const [active, setActive] = useState("home");
   const [lit, setLit] = useState("home");
+  const [shown, setShown] = useState(false);
+
+  useEffect(() => {
+    if (!floating) return;
+    const hero = document.getElementById("home");
+    if (!hero) return;
+    const io = new IntersectionObserver(([e]) => setShown(!e.isIntersecting), { rootMargin: "-90px 0px 0px 0px" });
+    io.observe(hero);
+    return () => io.disconnect();
+  }, [floating]);
 
   const place = (id: string) => {
     const a = navRef.current?.querySelector<HTMLAnchorElement>(`a[href="#${id}"]`);
@@ -78,7 +92,14 @@ function Nav() {
   }, [active]);
 
   return (
-    <nav className="nav" aria-label="Primary" ref={navRef} onPointerLeave={() => place(active)} onBlur={() => place(active)}>
+    <nav
+      className={floating ? `nav nav--float${shown ? " is-shown" : ""}` : "nav"}
+      aria-label={floating ? "Sections" : "Primary"}
+      inert={floating && !shown}
+      ref={navRef}
+      onPointerLeave={() => place(active)}
+      onBlur={() => place(active)}
+    >
       <span className="glide" ref={glide} aria-hidden="true" />
       {NAV.map(([id, label]) => (
         <a
@@ -95,6 +116,8 @@ function Nav() {
     </nav>
   );
 }
+
+export const FloatingNav = () => <Nav floating />;
 
 /* ───────── hero ───────── */
 const LETTERS = ["M", "I", "R", "A", "J"];

@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
   // No image-optimisation server on static hosting; assets are pre-sized by work/workflows/build_assets.py.
   images: { unoptimized: true },
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
+  // The dev badge sits where the floating back button lives.
+  devIndicators: false,
   turbopack: {
     // A stray lockfile lives in the home directory; pin the workspace root.
     root: __dirname,

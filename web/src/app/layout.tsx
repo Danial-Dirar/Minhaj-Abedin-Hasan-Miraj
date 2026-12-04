@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Inter_Tight } from "next/font/google";
-import { Cursor, Motion, Preloader, SmoothScroll } from "@/components/effects";
+import { BackButton, Cursor, Motion, Preloader, SmoothScroll } from "@/components/effects";
 import "./globals.css";
 
 // Archivo carries a width axis (62–125) used for the wide display type.
@@ -32,6 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="main">
           <Motion>{children}</Motion>
         </main>
+        <BackButton />
       </body>
     </html>
   );
