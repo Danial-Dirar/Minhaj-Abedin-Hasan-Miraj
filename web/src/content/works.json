@@ -1,0 +1,1299 @@
+{
+ "categories": [
+  {
+   "id": "identity",
+   "label": "Logo & identity"
+  },
+  {
+   "id": "typography",
+   "label": "Typography"
+  },
+  {
+   "id": "campaign",
+   "label": "Campaigns"
+  },
+  {
+   "id": "social",
+   "label": "Social"
+  },
+  {
+   "id": "print",
+   "label": "Print & packaging"
+  },
+  {
+   "id": "motion",
+   "label": "Motion"
+  }
+ ],
+ "projects": [
+  {
+   "slug": "fusion-crafts",
+   "category": "identity",
+   "title": "Fusion Crafts",
+   "client": "Fusion Crafts",
+   "year": "2026",
+   "kind": "Brand identity",
+   "summary": "An interior studio mark built from two folded planes, the F and the C sharing one stroke. Sketched on paper, set on a construction grid, then tested on every colour in the palette.",
+   "cover": {
+    "src": "/work/fusion-crafts/01.webp",
+    "sm": "/work/fusion-crafts/01-sm.webp",
+    "w": 1877,
+    "h": 1877
+   },
+   "images": [
+    {
+     "src": "/work/fusion-crafts/01.webp",
+     "sm": "/work/fusion-crafts/01-sm.webp",
+     "w": 1877,
+     "h": 1877
+    },
+    {
+     "src": "/work/fusion-crafts/02.webp",
+     "sm": "/work/fusion-crafts/02-sm.webp",
+     "w": 1440,
+     "h": 1920
+    },
+    {
+     "src": "/work/fusion-crafts/03.webp",
+     "sm": "/work/fusion-crafts/03-sm.webp",
+     "w": 1575,
+     "h": 819
+    },
+    {
+     "src": "/work/fusion-crafts/04.webp",
+     "sm": "/work/fusion-crafts/04-sm.webp",
+     "w": 2000,
+     "h": 870
+    },
+    {
+     "src": "/work/fusion-crafts/05.webp",
+     "sm": "/work/fusion-crafts/05-sm.webp",
+     "w": 2000,
+     "h": 1003
+    },
+    {
+     "src": "/work/fusion-crafts/06.webp",
+     "sm": "/work/fusion-crafts/06-sm.webp",
+     "w": 1877,
+     "h": 1877
+    },
+    {
+     "src": "/work/fusion-crafts/07.webp",
+     "sm": "/work/fusion-crafts/07-sm.webp",
+     "w": 1909,
+     "h": 2000
+    },
+    {
+     "src": "/work/fusion-crafts/08.webp",
+     "sm": "/work/fusion-crafts/08-sm.webp",
+     "w": 1863,
+     "h": 1734
+    },
+    {
+     "src": "/work/fusion-crafts/09.webp",
+     "sm": "/work/fusion-crafts/09-sm.webp",
+     "w": 1877,
+     "h": 1877
+    },
+    {
+     "src": "/work/fusion-crafts/10.webp",
+     "sm": "/work/fusion-crafts/10-sm.webp",
+     "w": 1877,
+     "h": 1877
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "razmoni-healthcare",
+   "category": "identity",
+   "title": "Razmoni Healthcare",
+   "client": "Razmoni Healthcare",
+   "year": "2026",
+   "kind": "Brand identity",
+   "summary": "A butterfly for a healthcare brand: four petals drawn from circles, two calm colours that overlap where care meets recovery.",
+   "cover": {
+    "src": "/work/razmoni-healthcare/01.webp",
+    "sm": "/work/razmoni-healthcare/01-sm.webp",
+    "w": 483,
+    "h": 468
+   },
+   "images": [
+    {
+     "src": "/work/razmoni-healthcare/01.webp",
+     "sm": "/work/razmoni-healthcare/01-sm.webp",
+     "w": 483,
+     "h": 468
+    },
+    {
+     "src": "/work/razmoni-healthcare/02.webp",
+     "sm": "/work/razmoni-healthcare/02-sm.webp",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "src": "/work/razmoni-healthcare/03.webp",
+     "sm": "/work/razmoni-healthcare/03-sm.webp",
+     "w": 1645,
+     "h": 918
+    },
+    {
+     "src": "/work/razmoni-healthcare/04.webp",
+     "sm": "/work/razmoni-healthcare/04-sm.webp",
+     "w": 1208,
+     "h": 306
+    },
+    {
+     "src": "/work/razmoni-healthcare/05.webp",
+     "sm": "/work/razmoni-healthcare/05-sm.webp",
+     "w": 492,
+     "h": 281
+    },
+    {
+     "src": "/work/razmoni-healthcare/06.webp",
+     "sm": "/work/razmoni-healthcare/06-sm.webp",
+     "w": 509,
+     "h": 484
+    },
+    {
+     "src": "/work/razmoni-healthcare/07.webp",
+     "sm": "/work/razmoni-healthcare/07-sm.webp",
+     "w": 873,
+     "h": 520
+    },
+    {
+     "src": "/work/razmoni-healthcare/08.webp",
+     "sm": "/work/razmoni-healthcare/08-sm.webp",
+     "w": 336,
+     "h": 291
+    },
+    {
+     "src": "/work/razmoni-healthcare/09.webp",
+     "sm": "/work/razmoni-healthcare/09-sm.webp",
+     "w": 336,
+     "h": 291
+    },
+    {
+     "src": "/work/razmoni-healthcare/10.webp",
+     "sm": "/work/razmoni-healthcare/10-sm.webp",
+     "w": 1014,
+     "h": 355
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "onnobhubon",
+   "category": "typography",
+   "title": "Onnobhubon",
+   "client": "Onnobhubon",
+   "year": "2026",
+   "kind": "Bangla and Latin logotype",
+   "summary": "A paired Bangla and English wordmark with one red swash cutting through both scripts, so the name reads the same in either language.",
+   "cover": {
+    "src": "/work/onnobhubon/01.webp",
+    "sm": "/work/onnobhubon/01-sm.webp",
+    "w": 1536,
+    "h": 1024
+   },
+   "images": [
+    {
+     "src": "/work/onnobhubon/01.webp",
+     "sm": "/work/onnobhubon/01-sm.webp",
+     "w": 1536,
+     "h": 1024
+    },
+    {
+     "src": "/work/onnobhubon/02.webp",
+     "sm": "/work/onnobhubon/02-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/onnobhubon/03.webp",
+     "sm": "/work/onnobhubon/03-sm.webp",
+     "w": 2000,
+     "h": 1125
+    },
+    {
+     "src": "/work/onnobhubon/04.webp",
+     "sm": "/work/onnobhubon/04-sm.webp",
+     "w": 2000,
+     "h": 1125
+    },
+    {
+     "src": "/work/onnobhubon/05.webp",
+     "sm": "/work/onnobhubon/05-sm.webp",
+     "w": 2000,
+     "h": 510
+    },
+    {
+     "src": "/work/onnobhubon/06.webp",
+     "sm": "/work/onnobhubon/06-sm.webp",
+     "w": 2000,
+     "h": 510
+    },
+    {
+     "src": "/work/onnobhubon/07.webp",
+     "sm": "/work/onnobhubon/07-sm.webp",
+     "w": 2000,
+     "h": 597
+    },
+    {
+     "src": "/work/onnobhubon/08.webp",
+     "sm": "/work/onnobhubon/08-sm.webp",
+     "w": 2000,
+     "h": 685
+    },
+    {
+     "src": "/work/onnobhubon/09.webp",
+     "sm": "/work/onnobhubon/09-sm.webp",
+     "w": 2000,
+     "h": 685
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "golpo-kotha",
+   "category": "typography",
+   "title": "Golpo Kotha",
+   "client": "Kabbik",
+   "year": "2026",
+   "kind": "Show logotype",
+   "summary": "Hand-built Bangla lettering for Kabbik's storytelling show, with a colour theme and a 3D logo reveal for the opener.",
+   "cover": {
+    "src": "/work/golpo-kotha/01.webp",
+    "sm": "/work/golpo-kotha/01-sm.webp",
+    "w": 2000,
+    "h": 1161
+   },
+   "images": [
+    {
+     "src": "/work/golpo-kotha/01.webp",
+     "sm": "/work/golpo-kotha/01-sm.webp",
+     "w": 2000,
+     "h": 1161
+    },
+    {
+     "src": "/work/golpo-kotha/02.webp",
+     "sm": "/work/golpo-kotha/02-sm.webp",
+     "w": 2000,
+     "h": 1280
+    },
+    {
+     "src": "/work/golpo-kotha/03.webp",
+     "sm": "/work/golpo-kotha/03-sm.webp",
+     "w": 2000,
+     "h": 1161
+    },
+    {
+     "src": "/work/golpo-kotha/04.webp",
+     "sm": "/work/golpo-kotha/04-sm.webp",
+     "w": 2000,
+     "h": 1405
+    },
+    {
+     "src": "/work/golpo-kotha/05.webp",
+     "sm": "/work/golpo-kotha/05-sm.webp",
+     "w": 2000,
+     "h": 962
+    }
+   ],
+   "videos": [
+    {
+     "src": "/work/golpo-kotha/v-golpo-kotha-logo-animation-output.mp4",
+     "poster": "/work/golpo-kotha/v-golpo-kotha-logo-animation-output.webp",
+     "w": 1280,
+     "h": 720,
+     "duration": 12.0,
+     "title": "Golpo Kotha logo reveal"
+    }
+   ]
+  },
+  {
+   "slug": "kabbik-world-cup",
+   "category": "campaign",
+   "title": "World Cup Quiz 2026",
+   "client": "Kabbik",
+   "year": "2026",
+   "kind": "Campaign, social, OOH and motion",
+   "summary": "A FIFA World Cup quiz campaign for Kabbik, run with Robi, Airtel, Grameenphone, Banglalink and bKash. Key visuals, partner versions, prize posters, motion and the grand final winner post.",
+   "cover": {
+    "src": "/work/kabbik-world-cup/01.webp",
+    "sm": "/work/kabbik-world-cup/01-sm.webp",
+    "w": 1080,
+    "h": 1080
+   },
+   "images": [
+    {
+     "src": "/work/kabbik-world-cup/01.webp",
+     "sm": "/work/kabbik-world-cup/01-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-world-cup/02.webp",
+     "sm": "/work/kabbik-world-cup/02-sm.webp",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "src": "/work/kabbik-world-cup/03.webp",
+     "sm": "/work/kabbik-world-cup/03-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-world-cup/04.webp",
+     "sm": "/work/kabbik-world-cup/04-sm.webp",
+     "w": 1414,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-world-cup/05.webp",
+     "sm": "/work/kabbik-world-cup/05-sm.webp",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/work/kabbik-world-cup/06.webp",
+     "sm": "/work/kabbik-world-cup/06-sm.webp",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/work/kabbik-world-cup/07.webp",
+     "sm": "/work/kabbik-world-cup/07-sm.webp",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "src": "/work/kabbik-world-cup/08.webp",
+     "sm": "/work/kabbik-world-cup/08-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-world-cup/09.webp",
+     "sm": "/work/kabbik-world-cup/09-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-world-cup/10.webp",
+     "sm": "/work/kabbik-world-cup/10-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-world-cup/11.webp",
+     "sm": "/work/kabbik-world-cup/11-sm.webp",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "src": "/work/kabbik-world-cup/12.webp",
+     "sm": "/work/kabbik-world-cup/12-sm.webp",
+     "w": 2000,
+     "h": 989
+    },
+    {
+     "src": "/work/kabbik-world-cup/13.webp",
+     "sm": "/work/kabbik-world-cup/13-sm.webp",
+     "w": 1254,
+     "h": 1254
+    }
+   ],
+   "videos": [
+    {
+     "src": "/work/kabbik-world-cup/v-kabbik-football-2.mp4",
+     "poster": "/work/kabbik-world-cup/v-kabbik-football-2.webp",
+     "w": 1080,
+     "h": 1080,
+     "duration": 21.8,
+     "title": "World Cup quiz spot"
+    },
+    {
+     "src": "/work/kabbik-world-cup/v-comp-1-3.mp4",
+     "poster": "/work/kabbik-world-cup/v-comp-1-3.webp",
+     "w": 1080,
+     "h": 1080,
+     "duration": 9.0,
+     "title": "World Cup badge loop"
+    },
+    {
+     "src": "/work/kabbik-world-cup/v-outro-1.mp4",
+     "poster": "/work/kabbik-world-cup/v-outro-1.webp",
+     "w": 1080,
+     "h": 1080,
+     "duration": 5.0,
+     "title": "Campaign outro"
+    }
+   ]
+  },
+  {
+   "slug": "bhoot-com",
+   "category": "campaign",
+   "title": "Bhoot.com Originals",
+   "client": "Bhoot.com",
+   "year": "2026",
+   "kind": "Audiobook covers and promos",
+   "summary": "Cover art for a horror audiobook series: one dark palette, one hand-set Bangla title style, a new scene for every story. Plus app placements, banners and a 36-second promo.",
+   "cover": {
+    "src": "/work/bhoot-com/01.webp",
+    "sm": "/work/bhoot-com/01-sm.webp",
+    "w": 1117,
+    "h": 1409
+   },
+   "images": [
+    {
+     "src": "/work/bhoot-com/01.webp",
+     "sm": "/work/bhoot-com/01-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/02.webp",
+     "sm": "/work/bhoot-com/02-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/03.webp",
+     "sm": "/work/bhoot-com/03-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/04.webp",
+     "sm": "/work/bhoot-com/04-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/05.webp",
+     "sm": "/work/bhoot-com/05-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/06.webp",
+     "sm": "/work/bhoot-com/06-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/07.webp",
+     "sm": "/work/bhoot-com/07-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/08.webp",
+     "sm": "/work/bhoot-com/08-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/09.webp",
+     "sm": "/work/bhoot-com/09-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/10.webp",
+     "sm": "/work/bhoot-com/10-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/11.webp",
+     "sm": "/work/bhoot-com/11-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/12.webp",
+     "sm": "/work/bhoot-com/12-sm.webp",
+     "w": 1117,
+     "h": 1409
+    },
+    {
+     "src": "/work/bhoot-com/13.webp",
+     "sm": "/work/bhoot-com/13-sm.webp",
+     "w": 988,
+     "h": 1592
+    },
+    {
+     "src": "/work/bhoot-com/14.webp",
+     "sm": "/work/bhoot-com/14-sm.webp",
+     "w": 1790,
+     "h": 879
+    },
+    {
+     "src": "/work/bhoot-com/15.webp",
+     "sm": "/work/bhoot-com/15-sm.webp",
+     "w": 2000,
+     "h": 730
+    },
+    {
+     "src": "/work/bhoot-com/16.webp",
+     "sm": "/work/bhoot-com/16-sm.webp",
+     "w": 1600,
+     "h": 983
+    }
+   ],
+   "videos": [
+    {
+     "src": "/work/bhoot-com/v-promoton-bhooth-com-is-03.mp4",
+     "poster": "/work/bhoot-com/v-promoton-bhooth-com-is-03.webp",
+     "w": 864,
+     "h": 1080,
+     "duration": 36.2,
+     "title": "Bhoot.com promo"
+    }
+   ]
+  },
+  {
+   "slug": "rupa-fl7",
+   "category": "campaign",
+   "title": "Frontline 7 Series",
+   "client": "Rupa",
+   "year": "2026",
+   "kind": "Product campaign",
+   "summary": "Launch visuals for Rupa's FL7 vest line: one bold red lockup, built for stories, feeds and banners.",
+   "cover": {
+    "src": "/work/rupa-fl7/01.webp",
+    "sm": "/work/rupa-fl7/01-sm.webp",
+    "w": 1254,
+    "h": 1254
+   },
+   "images": [
+    {
+     "src": "/work/rupa-fl7/01.webp",
+     "sm": "/work/rupa-fl7/01-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/rupa-fl7/02.webp",
+     "sm": "/work/rupa-fl7/02-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/rupa-fl7/03.webp",
+     "sm": "/work/rupa-fl7/03-sm.webp",
+     "w": 810,
+     "h": 1440
+    },
+    {
+     "src": "/work/rupa-fl7/04.webp",
+     "sm": "/work/rupa-fl7/04-sm.webp",
+     "w": 810,
+     "h": 1440
+    },
+    {
+     "src": "/work/rupa-fl7/05.webp",
+     "sm": "/work/rupa-fl7/05-sm.webp",
+     "w": 810,
+     "h": 1440
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "kabbik-social",
+   "category": "social",
+   "title": "Kabbik, always on",
+   "client": "Kabbik",
+   "year": "2026",
+   "kind": "Social media",
+   "summary": "A year of feed posts for Bangladesh's audiobook app: offers, telco bundles, seasonal moments and an illustrated series, all in one purple world.",
+   "cover": {
+    "src": "/work/kabbik-social/01.webp",
+    "sm": "/work/kabbik-social/01-sm.webp",
+    "w": 1254,
+    "h": 1254
+   },
+   "images": [
+    {
+     "src": "/work/kabbik-social/01.webp",
+     "sm": "/work/kabbik-social/01-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-social/02.webp",
+     "sm": "/work/kabbik-social/02-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-social/03.webp",
+     "sm": "/work/kabbik-social/03-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/04.webp",
+     "sm": "/work/kabbik-social/04-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-social/05.webp",
+     "sm": "/work/kabbik-social/05-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/06.webp",
+     "sm": "/work/kabbik-social/06-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/07.webp",
+     "sm": "/work/kabbik-social/07-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/08.webp",
+     "sm": "/work/kabbik-social/08-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/09.webp",
+     "sm": "/work/kabbik-social/09-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-social/10.webp",
+     "sm": "/work/kabbik-social/10-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-social/11.webp",
+     "sm": "/work/kabbik-social/11-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/12.webp",
+     "sm": "/work/kabbik-social/12-sm.webp",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-social/13.webp",
+     "sm": "/work/kabbik-social/13-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/14.webp",
+     "sm": "/work/kabbik-social/14-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/15.webp",
+     "sm": "/work/kabbik-social/15-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-social/16.webp",
+     "sm": "/work/kabbik-social/16-sm.webp",
+     "w": 1600,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/17.webp",
+     "sm": "/work/kabbik-social/17-sm.webp",
+     "w": 1600,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/18.webp",
+     "sm": "/work/kabbik-social/18-sm.webp",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "src": "/work/kabbik-social/19.webp",
+     "sm": "/work/kabbik-social/19-sm.webp",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "src": "/work/kabbik-social/20.webp",
+     "sm": "/work/kabbik-social/20-sm.webp",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "src": "/work/kabbik-social/21.webp",
+     "sm": "/work/kabbik-social/21-sm.webp",
+     "w": 1600,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/22.webp",
+     "sm": "/work/kabbik-social/22-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/kabbik-social/23.webp",
+     "sm": "/work/kabbik-social/23-sm.webp",
+     "w": 2000,
+     "h": 750
+    }
+   ],
+   "videos": [
+    {
+     "src": "/work/kabbik-social/v-10-book-1.mp4",
+     "poster": "/work/kabbik-social/v-10-book-1.webp",
+     "w": 1080,
+     "h": 1080,
+     "duration": 14.0,
+     "title": "Classic stories offer"
+    },
+    {
+     "src": "/work/kabbik-social/v-best-salling.mp4",
+     "poster": "/work/kabbik-social/v-best-salling.webp",
+     "w": 1080,
+     "h": 1080,
+     "duration": 17.7,
+     "title": "Best sellers offer"
+    },
+    {
+     "src": "/work/kabbik-social/v-moner-golpo-2.mp4",
+     "poster": "/work/kabbik-social/v-moner-golpo-2.webp",
+     "w": 1080,
+     "h": 1080,
+     "duration": 10.0,
+     "title": "Moner Golpo offer"
+    },
+    {
+     "src": "/work/kabbik-social/v-no-time-to-read-copy-1.mp4",
+     "poster": "/work/kabbik-social/v-no-time-to-read-copy-1.webp",
+     "w": 864,
+     "h": 1080,
+     "duration": 32.4,
+     "title": "No time to read?"
+    }
+   ]
+  },
+  {
+   "slug": "festive",
+   "category": "social",
+   "title": "Seasons and festivals",
+   "client": "Multiple brands",
+   "year": "2026",
+   "kind": "Social media",
+   "summary": "Pohela Boishakh, Eid and May Day posts for nine brands, each one in the brand's own colours and voice.",
+   "cover": {
+    "src": "/work/festive/01.webp",
+    "sm": "/work/festive/01-sm.webp",
+    "w": 2000,
+    "h": 2000
+   },
+   "images": [
+    {
+     "src": "/work/festive/01.webp",
+     "sm": "/work/festive/01-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/festive/02.webp",
+     "sm": "/work/festive/02-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/festive/03.webp",
+     "sm": "/work/festive/03-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/festive/04.webp",
+     "sm": "/work/festive/04-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/festive/05.webp",
+     "sm": "/work/festive/05-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/festive/06.webp",
+     "sm": "/work/festive/06-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/festive/07.webp",
+     "sm": "/work/festive/07-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/festive/08.webp",
+     "sm": "/work/festive/08-sm.webp",
+     "w": 1400,
+     "h": 1400
+    },
+    {
+     "src": "/work/festive/09.webp",
+     "sm": "/work/festive/09-sm.webp",
+     "w": 1200,
+     "h": 1200
+    },
+    {
+     "src": "/work/festive/10.webp",
+     "sm": "/work/festive/10-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/festive/11.webp",
+     "sm": "/work/festive/11-sm.webp",
+     "w": 1199,
+     "h": 1312
+    },
+    {
+     "src": "/work/festive/12.webp",
+     "sm": "/work/festive/12-sm.webp",
+     "w": 1200,
+     "h": 1200
+    },
+    {
+     "src": "/work/festive/13.webp",
+     "sm": "/work/festive/13-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/festive/14.webp",
+     "sm": "/work/festive/14-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/festive/15.webp",
+     "sm": "/work/festive/15-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/festive/16.webp",
+     "sm": "/work/festive/16-sm.webp",
+     "w": 2000,
+     "h": 2000
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "fusion-social",
+   "category": "social",
+   "title": "Fusion Crafts, interiors",
+   "client": "Fusion Crafts",
+   "year": "2026",
+   "kind": "Social media",
+   "summary": "Interior design posts that sell a feeling first: light, materials, and one clear question per post.",
+   "cover": {
+    "src": "/work/fusion-social/01.webp",
+    "sm": "/work/fusion-social/01-sm.webp",
+    "w": 1080,
+    "h": 1080
+   },
+   "images": [
+    {
+     "src": "/work/fusion-social/01.webp",
+     "sm": "/work/fusion-social/01-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/fusion-social/02.webp",
+     "sm": "/work/fusion-social/02-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/fusion-social/03.webp",
+     "sm": "/work/fusion-social/03-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/fusion-social/04.webp",
+     "sm": "/work/fusion-social/04-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/fusion-social/05.webp",
+     "sm": "/work/fusion-social/05-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/fusion-social/06.webp",
+     "sm": "/work/fusion-social/06-sm.webp",
+     "w": 1080,
+     "h": 1080
+    },
+    {
+     "src": "/work/fusion-social/07.webp",
+     "sm": "/work/fusion-social/07-sm.webp",
+     "w": 2000,
+     "h": 2000
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "otithee",
+   "category": "social",
+   "title": "Otithee travel",
+   "client": "Otithee",
+   "year": "2026",
+   "kind": "Social media",
+   "summary": "Flight and tour offers, including a bKash payment campaign, framed through an airplane window.",
+   "cover": {
+    "src": "/work/otithee/01.webp",
+    "sm": "/work/otithee/01-sm.webp",
+    "w": 2000,
+    "h": 2000
+   },
+   "images": [
+    {
+     "src": "/work/otithee/01.webp",
+     "sm": "/work/otithee/01-sm.webp",
+     "w": 2000,
+     "h": 2000
+    },
+    {
+     "src": "/work/otithee/02.webp",
+     "sm": "/work/otithee/02-sm.webp",
+     "w": 2000,
+     "h": 1993
+    },
+    {
+     "src": "/work/otithee/03.webp",
+     "sm": "/work/otithee/03-sm.webp",
+     "w": 1599,
+     "h": 2000
+    },
+    {
+     "src": "/work/otithee/04.webp",
+     "sm": "/work/otithee/04-sm.webp",
+     "w": 2000,
+     "h": 2000
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "kabbik-catalogue",
+   "category": "print",
+   "title": "Kabbik sponsorship catalogue",
+   "client": "Kabbik",
+   "year": "2026",
+   "kind": "Print catalogue",
+   "summary": "A sales catalogue for brand partners: audience data, placements and price tiers, laid out so a media buyer finds the number they need in seconds.",
+   "cover": {
+    "src": "/work/kabbik-catalogue/01.webp",
+    "sm": "/work/kabbik-catalogue/01-sm.webp",
+    "w": 887,
+    "h": 1252
+   },
+   "images": [
+    {
+     "src": "/work/kabbik-catalogue/01.webp",
+     "sm": "/work/kabbik-catalogue/01-sm.webp",
+     "w": 887,
+     "h": 1252
+    },
+    {
+     "src": "/work/kabbik-catalogue/02.webp",
+     "sm": "/work/kabbik-catalogue/02-sm.webp",
+     "w": 877,
+     "h": 1252
+    },
+    {
+     "src": "/work/kabbik-catalogue/03.webp",
+     "sm": "/work/kabbik-catalogue/03-sm.webp",
+     "w": 879,
+     "h": 1248
+    },
+    {
+     "src": "/work/kabbik-catalogue/04.webp",
+     "sm": "/work/kabbik-catalogue/04-sm.webp",
+     "w": 878,
+     "h": 1251
+    },
+    {
+     "src": "/work/kabbik-catalogue/05.webp",
+     "sm": "/work/kabbik-catalogue/05-sm.webp",
+     "w": 880,
+     "h": 1250
+    },
+    {
+     "src": "/work/kabbik-catalogue/06.webp",
+     "sm": "/work/kabbik-catalogue/06-sm.webp",
+     "w": 888,
+     "h": 1257
+    },
+    {
+     "src": "/work/kabbik-catalogue/07.webp",
+     "sm": "/work/kabbik-catalogue/07-sm.webp",
+     "w": 883,
+     "h": 1251
+    },
+    {
+     "src": "/work/kabbik-catalogue/08.webp",
+     "sm": "/work/kabbik-catalogue/08-sm.webp",
+     "w": 884,
+     "h": 1251
+    },
+    {
+     "src": "/work/kabbik-catalogue/09.webp",
+     "sm": "/work/kabbik-catalogue/09-sm.webp",
+     "w": 881,
+     "h": 1253
+    },
+    {
+     "src": "/work/kabbik-catalogue/10.webp",
+     "sm": "/work/kabbik-catalogue/10-sm.webp",
+     "w": 885,
+     "h": 1254
+    },
+    {
+     "src": "/work/kabbik-catalogue/11.webp",
+     "sm": "/work/kabbik-catalogue/11-sm.webp",
+     "w": 882,
+     "h": 1251
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "kabbik-studios",
+   "category": "print",
+   "title": "Kabbik Studios brochure",
+   "client": "Kabbik Studios",
+   "year": "2026",
+   "kind": "Print brochure",
+   "summary": "A brochure for Kabbik's recording studio: the rooms, the gear, and day and night pricing.",
+   "cover": {
+    "src": "/work/kabbik-studios/01.webp",
+    "sm": "/work/kabbik-studios/01-sm.webp",
+    "w": 1190,
+    "h": 1682
+   },
+   "images": [
+    {
+     "src": "/work/kabbik-studios/01.webp",
+     "sm": "/work/kabbik-studios/01-sm.webp",
+     "w": 1190,
+     "h": 1682
+    },
+    {
+     "src": "/work/kabbik-studios/02.webp",
+     "sm": "/work/kabbik-studios/02-sm.webp",
+     "w": 1190,
+     "h": 1678
+    },
+    {
+     "src": "/work/kabbik-studios/03.webp",
+     "sm": "/work/kabbik-studios/03-sm.webp",
+     "w": 1192,
+     "h": 1686
+    },
+    {
+     "src": "/work/kabbik-studios/04.webp",
+     "sm": "/work/kabbik-studios/04-sm.webp",
+     "w": 1190,
+     "h": 1682
+    },
+    {
+     "src": "/work/kabbik-studios/05.webp",
+     "sm": "/work/kabbik-studios/05-sm.webp",
+     "w": 1190,
+     "h": 1682
+    },
+    {
+     "src": "/work/kabbik-studios/06.webp",
+     "sm": "/work/kabbik-studios/06-sm.webp",
+     "w": 1190,
+     "h": 1682
+    },
+    {
+     "src": "/work/kabbik-studios/07.webp",
+     "sm": "/work/kabbik-studios/07-sm.webp",
+     "w": 1190,
+     "h": 1682
+    },
+    {
+     "src": "/work/kabbik-studios/08.webp",
+     "sm": "/work/kabbik-studios/08-sm.webp",
+     "w": 1190,
+     "h": 1682
+    },
+    {
+     "src": "/work/kabbik-studios/09.webp",
+     "sm": "/work/kabbik-studios/09-sm.webp",
+     "w": 1190,
+     "h": 1682
+    }
+   ],
+   "videos": [
+    {
+     "src": "/work/kabbik-studios/v-render-2.mp4",
+     "poster": "/work/kabbik-studios/v-render-2.webp",
+     "w": 1280,
+     "h": 720,
+     "duration": 10.0,
+     "title": "Kabbik Voice Academy logo reveal"
+    }
+   ]
+  },
+  {
+   "slug": "kabbik-deck",
+   "category": "print",
+   "title": "Kabbik partner deck",
+   "client": "Kabbik",
+   "year": "2026",
+   "kind": "Presentation",
+   "summary": "The same partnership story as the catalogue, rebuilt as a 16:9 pitch deck.",
+   "cover": {
+    "src": "/work/kabbik-deck/01.webp",
+    "sm": "/work/kabbik-deck/01-sm.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   "images": [
+    {
+     "src": "/work/kabbik-deck/01.webp",
+     "sm": "/work/kabbik-deck/01-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-deck/02.webp",
+     "sm": "/work/kabbik-deck/02-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-deck/03.webp",
+     "sm": "/work/kabbik-deck/03-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-deck/04.webp",
+     "sm": "/work/kabbik-deck/04-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-deck/05.webp",
+     "sm": "/work/kabbik-deck/05-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-deck/06.webp",
+     "sm": "/work/kabbik-deck/06-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-deck/07.webp",
+     "sm": "/work/kabbik-deck/07-sm.webp",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "/work/kabbik-deck/08.webp",
+     "sm": "/work/kabbik-deck/08-sm.webp",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "raindrops",
+   "category": "print",
+   "title": "RainDrops drinking water",
+   "client": "Promixco",
+   "year": "2025",
+   "kind": "Packaging and ad",
+   "summary": "Bottle labels in three sizes for RainDrops water, and the key visual that launched them.",
+   "cover": {
+    "src": "/work/raindrops/01.webp",
+    "sm": "/work/raindrops/01-sm.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   "images": [
+    {
+     "src": "/work/raindrops/01.webp",
+     "sm": "/work/raindrops/01-sm.webp",
+     "w": 1400,
+     "h": 1400
+    },
+    {
+     "src": "/work/raindrops/02.webp",
+     "sm": "/work/raindrops/02-sm.webp",
+     "w": 1400,
+     "h": 1361
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "kabbik-promo",
+   "category": "motion",
+   "title": "Kabbik promo film",
+   "client": "Kabbik",
+   "year": "2026",
+   "kind": "Motion graphics",
+   "summary": "A 72-second promo that wraps a host on camera in motion graphics: offers, app screens, and a bKash payment walkthrough.",
+   "cover": {
+    "src": "/work/kabbik-promo/v-output-3.webp",
+    "sm": "/work/kabbik-promo/v-output-3.webp",
+    "w": 1280,
+    "h": 720
+   },
+   "images": [],
+   "videos": [
+    {
+     "src": "/work/kabbik-promo/v-output-3.mp4",
+     "poster": "/work/kabbik-promo/v-output-3.webp",
+     "w": 1280,
+     "h": 720,
+     "duration": 71.6,
+     "title": "Kabbik promo film"
+    }
+   ]
+  }
+ ]
+}

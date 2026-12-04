@@ -1,0 +1,115 @@
+{
+  "_doc": "Curated portfolio. 'pick' entries are contact-sheet keys from sheet-index.json (group#n); 'videos' are paths under _src/social. First image is the cover. build_assets.py turns this into web/public/work/** and web/src/content/works.json.",
+  "categories": [
+    { "id": "identity", "label": "Logo & identity" },
+    { "id": "typography", "label": "Typography" },
+    { "id": "campaign", "label": "Campaigns" },
+    { "id": "social", "label": "Social" },
+    { "id": "print", "label": "Print & packaging" },
+    { "id": "motion", "label": "Motion" }
+  ],
+  "projects": [
+    {
+      "slug": "fusion-crafts", "category": "identity", "title": "Fusion Crafts", "client": "Fusion Crafts", "year": "2026",
+      "kind": "Brand identity",
+      "summary": "An interior studio mark built from two folded planes, the F and the C sharing one stroke. Sketched on paper, set on a construction grid, then tested on every colour in the palette.",
+      "pick": ["logo#15", "logo#21", "logo#22", "logo#1", "logo#19", "logo#16", "logo#0", "logo#2", "logo#17", "logo#18"]
+    },
+    {
+      "slug": "razmoni-healthcare", "category": "identity", "title": "Razmoni Healthcare", "client": "Razmoni Healthcare", "year": "2026",
+      "kind": "Brand identity",
+      "summary": "A butterfly for a healthcare brand: four petals drawn from circles, two calm colours that overlap where care meets recovery.",
+      "pick": ["logo#6", "logo#3", "logo#7", "logo#8", "logo#9", "logo#4", "logo#13", "logo#10", "logo#11", "logo#5"]
+    },
+    {
+      "slug": "onnobhubon", "category": "typography", "title": "Onnobhubon", "client": "Onnobhubon", "year": "2026",
+      "kind": "Bangla and Latin logotype",
+      "summary": "A paired Bangla and English wordmark with one red swash cutting through both scripts, so the name reads the same in either language.",
+      "pick": ["Projects#12", "typography#0", "typography#1", "typography#7", "typography#2", "typography#3", "typography#4", "typography#5", "typography#6"]
+    },
+    {
+      "slug": "golpo-kotha", "category": "typography", "title": "Golpo Kotha", "client": "Kabbik", "year": "2026",
+      "kind": "Show logotype",
+      "summary": "Hand-built Bangla lettering for Kabbik's storytelling show, with a colour theme and a 3D logo reveal for the opener.",
+      "pick": ["typography#11", "typography#8", "typography#9", "typography#10", "typography#12"],
+      "videos": ["motions/golpo kotha__logo animation  output.mp4"]
+    },
+    {
+      "slug": "kabbik-world-cup", "category": "campaign", "title": "World Cup Quiz 2026", "client": "Kabbik", "year": "2026",
+      "kind": "Campaign, social, OOH and motion",
+      "summary": "A FIFA World Cup quiz campaign for Kabbik, run with Robi, Airtel, Grameenphone, Banglalink and bKash. Key visuals, partner versions, prize posters, motion and the grand final winner post.",
+      "pick": ["Projects/Fifa#19", "Projects/Fifa#0", "Projects/Fifa#9", "Projects/Fifa#3", "Projects/Fifa#20", "Projects/Fifa#21", "Projects/Fifa#22", "Projects/Fifa#23", "Projects/Fifa#10", "Projects/Fifa#7", "Projects/Fifa#4", "Projects/Fifa#14", "social/kabbik#38"],
+      "videos": ["motions/Kabbik Football(2).mp4", "motions/Comp 1_3.mp4", "motions/outro (1).mp4"]
+    },
+    {
+      "slug": "bhoot-com", "category": "campaign", "title": "Bhoot.com Originals", "client": "Bhoot.com", "year": "2026",
+      "kind": "Audiobook covers and promos",
+      "summary": "Cover art for a horror audiobook series: one dark palette, one hand-set Bangla title style, a new scene for every story. Plus app placements, banners and a 36-second promo.",
+      "pick": ["Projects#30", "Projects#13", "Projects#16", "Projects#17", "Projects#20", "Projects#21", "Projects#23", "Projects#25", "Projects#26", "Projects#28", "Projects#14", "Projects#19", "Projects#8", "Projects#36", "Projects#37", "Projects#38"],
+      "videos": ["motions/PROMOTON_BHOOTH.COM _is_03.mp4"]
+    },
+    {
+      "slug": "rupa-fl7", "category": "campaign", "title": "Frontline 7 Series", "client": "Rupa", "year": "2026",
+      "kind": "Product campaign",
+      "summary": "Launch visuals for Rupa's FL7 vest line: one bold red lockup, built for stories, feeds and banners.",
+      "pick": ["Printing/F7#4", "Printing/F7#5", "Printing/F7#2", "Printing/F7#3", "Printing/F7#1"]
+    },
+    {
+      "slug": "kabbik-social", "category": "social", "title": "Kabbik, always on", "client": "Kabbik", "year": "2026",
+      "kind": "Social media",
+      "summary": "A year of feed posts for Bangladesh's audiobook app: offers, telco bundles, seasonal moments and an illustrated series, all in one purple world.",
+      "pick": ["social/kabbik#4", "social/kabbik#2", "social/kabbik#0", "social/kabbik#5", "social/kabbik#19", "social/kabbik#20", "social/kabbik#41", "social/kabbik#46", "social/kabbik#50", "social/kabbik#52", "social/kabbik#53", "social/kabbik#54", "social/kabbik#57", "social/kabbik#58", "social/kabbik#62", "social/design#0", "social/design#3", "social/design#29", "social/design#30", "social/design#31", "social/design#38", "social/design#51", "social/kabbik#26"],
+      "videos": ["motions/10 book (1).mp4", "motions/Best Salling.mp4", "motions/Moner golpo (2).mp4", "social/design/un/No time to read-copy 1.mp4"]
+    },
+    {
+      "slug": "festive", "category": "social", "title": "Seasons and festivals", "client": "Multiple brands", "year": "2026",
+      "kind": "Social media",
+      "summary": "Pohela Boishakh, Eid and May Day posts for nine brands, each one in the brand's own colours and voice.",
+      "pick": ["social/boiskhak#5", "social/boiskhak#0", "social/boiskhak#1", "social/boiskhak#2", "social/boiskhak#3", "social/boiskhak#4", "social/boiskhak#6", "social/boiskhak#7", "social/be projects#0", "social/be projects#1", "social/be projects#4", "social/be projects#7", "social/be projects#10", "social/kabbik#6", "social/kabbik#7", "social/kabbik#8"]
+    },
+    {
+      "slug": "fusion-social", "category": "social", "title": "Fusion Crafts, interiors", "client": "Fusion Crafts", "year": "2026",
+      "kind": "Social media",
+      "summary": "Interior design posts that sell a feeling first: light, materials, and one clear question per post.",
+      "pick": ["social/fu jpej#3", "social/fu jpej#2", "social/fu jpej#4", "social/fu jpej#0", "social/fu jpej#1", "social/fu jpej#5", "social/fu jpej#6"]
+    },
+    {
+      "slug": "otithee", "category": "social", "title": "Otithee travel", "client": "Otithee", "year": "2026",
+      "kind": "Social media",
+      "summary": "Flight and tour offers, including a bKash payment campaign, framed through an airplane window.",
+      "pick": ["social/be projects#14", "social/be projects#2", "social/be projects#13", "social/be projects#5"]
+    },
+    {
+      "slug": "kabbik-catalogue", "category": "print", "title": "Kabbik sponsorship catalogue", "client": "Kabbik", "year": "2026",
+      "kind": "Print catalogue",
+      "summary": "A sales catalogue for brand partners: audience data, placements and price tiers, laid out so a media buyer finds the number they need in seconds.",
+      "pick": ["Printing/cataloge#1", "Printing/cataloge#0", "Printing/cataloge#3", "Printing/cataloge#5", "Printing/cataloge#6", "Printing/cataloge#7", "Printing/cataloge#11", "Printing/cataloge#12", "Printing/cataloge#16", "Printing/cataloge#8", "Printing/cataloge#13"]
+    },
+    {
+      "slug": "kabbik-studios", "category": "print", "title": "Kabbik Studios brochure", "client": "Kabbik Studios", "year": "2026",
+      "kind": "Print brochure",
+      "summary": "A brochure for Kabbik's recording studio: the rooms, the gear, and day and night pricing.",
+      "pick": ["Printing/cataloge#18", "Printing/cataloge#20", "Printing/cataloge#22", "Printing/cataloge#21", "Printing/cataloge#23", "Printing/cataloge#24", "Printing/cataloge#25", "Printing/cataloge#26", "Printing/cataloge#27"],
+      "videos": ["motions/Render 2.mp4"]
+    },
+    {
+      "slug": "kabbik-deck", "category": "print", "title": "Kabbik partner deck", "client": "Kabbik", "year": "2026",
+      "kind": "Presentation",
+      "summary": "The same partnership story as the catalogue, rebuilt as a 16:9 pitch deck.",
+      "pick": ["Projects/ppt jpej#0", "Projects/ppt jpej#4", "Projects/ppt jpej#6", "Projects/ppt jpej#8", "Projects/ppt jpej#9", "Projects/ppt jpej#10", "Projects/ppt jpej#5", "Projects/ppt jpej#3"]
+    },
+    {
+      "slug": "raindrops", "category": "print", "title": "RainDrops drinking water", "client": "Promixco", "year": "2025",
+      "kind": "Packaging and ad",
+      "summary": "Bottle labels in three sizes for RainDrops water, and the key visual that launched them.",
+      "pick": ["social/be projects#8", "social/be projects#12"]
+    },
+    {
+      "slug": "kabbik-promo", "category": "motion", "title": "Kabbik promo film", "client": "Kabbik", "year": "2026",
+      "kind": "Motion graphics",
+      "summary": "A 72-second promo that wraps a host on camera in motion graphics: offers, app screens, and a bKash payment walkthrough.",
+      "pick": [],
+      "videos": ["motions/Output-3.mp4"]
+    }
+  ]
+}

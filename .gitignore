@@ -10,3 +10,7 @@ __pycache__/
 # Raw source photos (Untitled.jpg shows a third party on screen)
 /*.jpg
 work/originals/
+
+# Source archive and its extraction (large, raw client work)
+social.zip
+_src/
