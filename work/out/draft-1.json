@@ -1,0 +1,14 @@
+{
+ "model": "qwen_image_2.1_int8_convrot",
+ "text_encoder": "qwen3vl_8b_int8_convrot",
+ "inputs": [
+  "originals/stage.jpg"
+ ],
+ "prompt": "Remove both microphones, their stands and the cables completely. Remove the computer screens, the browser window, the video call tiles and everything behind the man. Place the same man against a seamless flat plain light grey studio backdrop (#d9d6d2), soft even studio lighting. Keep the man exactly the same: same face, same eyes looking to the left, same short black wavy hair, same trimmed beard, same magenta button-up shirt with its collar and buttons, same pose and same framing. The thin earphone cable on his shirt is removed. Photorealistic, sharp.",
+ "seed": 20261019,
+ "steps": 40,
+ "cfg": 1.0,
+ "sampler": "euler/simple",
+ "resolution": 1024,
+ "seconds": 38
+}

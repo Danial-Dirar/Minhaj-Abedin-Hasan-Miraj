@@ -1,0 +1,12 @@
+# Personal documents: the repo is public, keep these local
+*.pdf
+# Third-party reference video
+*.mp4
+# Large intermediates from the Qwen / rembg runs
+work/out/*.png
+!work/out/miraj-cutout-full.png
+work/out/*.jpg
+__pycache__/
+# Raw source photos (Untitled.jpg shows a third party on screen)
+/*.jpg
+work/originals/
