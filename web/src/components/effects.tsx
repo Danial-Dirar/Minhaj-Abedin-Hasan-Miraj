@@ -168,6 +168,18 @@ export function BackButton() {
   const isHome = path === "/";
   const stack = useRef<number[]>([]);
   const [mode, setMode] = useState<"none" | "back" | "top">("none");
+  const [lifted, setLifted] = useState(false);
+
+  // At the very bottom, rise above the footer line so it never covers the copyright.
+  useEffect(() => {
+    const check = () => setLifted(innerHeight + scrollY > document.documentElement.scrollHeight - 80);
+    addEventListener("scroll", check, { passive: true });
+    const id = requestAnimationFrame(check);
+    return () => {
+      cancelAnimationFrame(id);
+      removeEventListener("scroll", check);
+    };
+  }, [path]);
 
   useEffect(() => {
     if (!isHome) return;
@@ -242,7 +254,7 @@ export function BackButton() {
   return (
     <button
       type="button"
-      className={`backbtn${current !== "none" ? " is-shown" : ""}`}
+      className={`backbtn${current !== "none" ? " is-shown" : ""}${lifted ? " is-lifted" : ""}`}
       onClick={go}
       aria-label={up ? "Back to top" : isHome ? "Back to where you were" : "Back to the work"}
       inert={current === "none"}

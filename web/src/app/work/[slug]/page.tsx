@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ViewTransition } from "react";
 import { Gallery, Videos } from "@/components/case";
+import { Credit } from "@/components/home";
 import { asset, categoryLabel, getProject, nextProject, pieceCount, projects } from "@/lib/works";
 
 export const dynamicParams = false;
@@ -113,6 +114,10 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
           <img src={asset(next.cover.sm)} alt="" loading="lazy" />
         </div>
       </Link>
+      <footer className="cs-foot">
+        <span>© 2026 Minhaj Abedin Hasan Miraj</span>
+        <Credit />
+      </footer>
     </>
   );
 }

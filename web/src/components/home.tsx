@@ -119,6 +119,16 @@ function Nav({ floating = false }: { floating?: boolean }) {
 
 export const FloatingNav = () => <Nav floating />;
 
+/** Site credit, shown in the home footer and at the bottom of every case study. */
+export const Credit = () => (
+  <span className="credit">
+    Designed and built by{" "}
+    <a href="https://danial-dirar.github.io" target="_blank" rel="noopener">
+      MD DANIAL DIRAR <span aria-hidden="true">↗</span>
+    </a>
+  </span>
+);
+
 /* ───────── hero ───────── */
 const LETTERS = ["M", "I", "R", "A", "J"];
 
@@ -652,6 +662,7 @@ export function Contact() {
       </div>
       <footer className="foot">
         <span>© 2026 Minhaj Abedin Hasan Miraj</span>
+        <Credit />
         <a href="#home">Back to top</a>
       </footer>
     </section>

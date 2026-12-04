@@ -113,6 +113,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* floating back button: arrow slides out and a twin slides in; the label unrolls on hover */
 .backbtn { position: fixed; z-index: 60; left: 24px; bottom: 24px; display: flex; align-items: center; height: 52px; padding: 0 0 0 4px; border-radius: 999px; background: var(--ink); color: var(--mist); border: 1px solid var(--hair-2); box-shadow: 0 12px 30px -12px rgba(0, 0, 0, 0.5); transform: translateY(160%); opacity: 0; transition: transform 0.6s var(--ease), opacity 0.4s, background-color 0.3s, padding 0.5s var(--ease); }
 .backbtn.is-shown { transform: none; opacity: 1; }
+.backbtn.is-shown.is-lifted { transform: translateY(-58px); }
 .backbtn__ico { position: relative; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; overflow: hidden; background: rgba(242, 239, 234, 0.1); }
 .backbtn__ico svg { position: absolute; width: 16px; transition: transform 0.55s var(--ease); }
 .backbtn__ico svg:last-child { transform: translateX(160%); }
@@ -325,6 +326,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .marquee svg { width: calc(var(--u) * 40); flex: none; }
 .foot { display: flex; justify-content: space-between; gap: 16px; padding: calc(var(--u) * 22) calc(var(--u) * 69) calc(var(--u) * 26); border-top: 1px solid rgba(21, 20, 19, 0.18); margin: 0 calc(var(--u) * -69); font-size: calc(var(--u) * 13); color: var(--stone); }
 .foot a { text-decoration: underline; text-underline-offset: 3px; }
+.foot .credit a, .cs-foot .credit a { text-decoration: none; font-weight: 650; letter-spacing: 0.01em; color: var(--ink); background-image: linear-gradient(var(--orange), var(--orange)); background-size: 0 1.5px; background-position: 0 100%; background-repeat: no-repeat; padding-bottom: 2px; transition: background-size 0.45s var(--ease); }
+.foot .credit a:hover, .cs-foot .credit a:hover, .credit a:focus-visible { background-size: 100% 1.5px; }
+.credit a span { display: inline-block; transition: transform 0.4s var(--ease); }
+.credit a:hover span { transform: translate(2px, -2px); }
+.cs-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; padding: calc(var(--u) * 22) calc(var(--u) * 57) calc(var(--u) * 26); background: var(--paper); color: var(--stone); border-top: 1px solid rgba(21, 20, 19, 0.18); font-size: calc(var(--u) * 13); }
 
 /* ═════════ CASE STUDY ═════════ */
 .cs-top { position: fixed; z-index: 30; left: 0; right: 0; top: 0; display: flex; justify-content: space-between; align-items: center; padding: calc(var(--u) * 22) calc(var(--u) * 57); pointer-events: none; }
