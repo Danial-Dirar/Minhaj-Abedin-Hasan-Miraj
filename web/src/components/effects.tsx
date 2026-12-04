@@ -112,15 +112,20 @@ export function Cursor() {
     if (!matchMedia("(pointer:fine)").matches || reduced()) return;
     const el = ring.current!;
     let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my, id = 0;
+    const classify = (t: Element | null) => {
+      const view = !!t?.closest("[data-cursor='view']");
+      el.classList.toggle("is-view", view);
+      el.classList.toggle("is-big", !view && !!t?.closest("a,button"));
+    };
     const move = (e: PointerEvent) => {
       mx = e.clientX;
       my = e.clientY;
       el.classList.add("is-on");
-      const t = e.target as Element;
-      const view = !!t.closest("[data-cursor='view']");
-      el.classList.toggle("is-view", view);
-      el.classList.toggle("is-big", !view && !!t.closest("a,button"));
+      classify(e.target as Element);
     };
+    // Scrolling moves content under a still pointer, so re-check what it is over.
+    const onScroll = () => classify(document.elementFromPoint(mx, my));
+    addEventListener("scroll", onScroll, { passive: true });
     const leave = () => el.classList.remove("is-on");
     const loop = () => {
       rx += (mx - rx) * 0.25;
@@ -133,6 +138,7 @@ export function Cursor() {
     id = requestAnimationFrame(loop);
     return () => {
       removeEventListener("pointermove", move);
+      removeEventListener("scroll", onScroll);
       document.documentElement.removeEventListener("pointerleave", leave);
       cancelAnimationFrame(id);
     };

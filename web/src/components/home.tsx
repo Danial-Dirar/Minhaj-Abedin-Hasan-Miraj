@@ -14,7 +14,7 @@ export const Arrow = ({ w = 16 }: { w?: number }) => (
     <path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" strokeWidth="1.6" />
   </svg>
 );
-export const Mark = ({ a = "#FE5000", b = "#F2EFEA" }: { a?: string; b?: string }) => (
+export const Mark = ({ a = "#EE6C33", b = "#F2EFEA" }: { a?: string; b?: string }) => (
   <svg viewBox="0 0 34 26" aria-hidden="true">
     <path d="M1 25 9.5 1 18 25z" fill={a} />
     <path d="M15 25 23.5 4 32 25z" fill={b} />
@@ -101,7 +101,48 @@ const LETTERS = ["M", "I", "R", "A", "J"];
 
 export function Hero() {
   const root = useRef<HTMLElement>(null);
+  const spot = useRef<HTMLDivElement>(null);
   const [drawn, setDrawn] = useState(false);
+
+  // Flashlight: the orange copy of the name shows only around the pointer.
+  // With no pointer over the hero (or on touch screens) the light drifts on its own.
+  useEffect(() => {
+    const hero = root.current!, el = spot.current!;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let tx = 0, ty = 0, x = 0, y = 0, manual = false, id = 0, alive = true;
+    const io = new IntersectionObserver(([e]) => (alive = e.isIntersecting));
+    io.observe(hero);
+    const move = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse") return;
+      const r = el.getBoundingClientRect();
+      tx = e.clientX - r.left;
+      ty = e.clientY - r.top;
+      manual = true;
+    };
+    const leave = () => (manual = false);
+    const loop = (t: number) => {
+      id = requestAnimationFrame(loop);
+      if (!alive) return;
+      if (!manual) {
+        const w = el.offsetWidth, h = el.offsetHeight;
+        tx = w * (0.5 + 0.42 * Math.sin(t / 2900));
+        ty = h * (0.5 + 0.35 * Math.sin(t / 1700));
+      }
+      x += (tx - x) * 0.09;
+      y += (ty - y) * 0.09;
+      el.style.setProperty("--sx", `${x.toFixed(1)}px`);
+      el.style.setProperty("--sy", `${y.toFixed(1)}px`);
+    };
+    hero.addEventListener("pointermove", move);
+    hero.addEventListener("pointerleave", leave);
+    id = requestAnimationFrame(loop);
+    return () => {
+      cancelAnimationFrame(id);
+      io.disconnect();
+      hero.removeEventListener("pointermove", move);
+      hero.removeEventListener("pointerleave", leave);
+    };
+  }, []);
   const [time, setTime] = useState("--:--");
   const { scrollY } = useScroll();
   // 0.12× drift while the hero is on screen; clamped so it stops once scrolled past.
@@ -175,14 +216,14 @@ export function Hero() {
           <circle className="orbit draw" cx="600" cy="600" r="420" style={{ "--len": 2639 } as React.CSSProperties} />
           <circle className="orbit orbit--o" cx="600" cy="600" r="540" />
           <g className="spin" style={{ "--t": "38s" } as React.CSSProperties}>
-            <circle cx="900" cy="600" r="7" fill="#FE5000" />
+            <circle cx="900" cy="600" r="7" fill="#EE6C33" />
           </g>
           <g className="spin spin--rev" style={{ "--t": "64s" } as React.CSSProperties}>
             <circle cx="600" cy="180" r="5" fill="#151413" />
             <circle cx="1020" cy="600" r="3.5" fill="#151413" />
           </g>
           <g className="spin" style={{ "--t": "90s" } as React.CSSProperties}>
-            <circle cx="60" cy="600" r="9" fill="none" stroke="#FE5000" strokeWidth="2" />
+            <circle cx="60" cy="600" r="9" fill="none" stroke="#151413" strokeOpacity="0.5" strokeWidth="2" />
           </g>
         </motion.svg>
 
@@ -193,6 +234,13 @@ export function Hero() {
             </span>
           ))}
         </h1>
+        <div className="mark mark--spot" aria-hidden="true" ref={spot}>
+          {LETTERS.map((l, i) => (
+            <span className="ch" key={i}>
+              <i>{l}</i>
+            </span>
+          ))}
+        </div>
 
         <div className="photo">
           <motion.div style={{ y: drift }}>
@@ -400,7 +448,7 @@ export function Trust() {
               <circle cx="7" cy="7" r="3" fill="currentColor" />
               <circle cx="17" cy="7" r="3" fill="currentColor" />
               <circle cx="7" cy="17" r="3" fill="currentColor" />
-              <circle cx="17" cy="17" r="3" fill="#FE5000" />
+              <circle cx="17" cy="17" r="3" fill="#EE6C33" />
             </svg>
           </span>
         </div>
@@ -572,7 +620,7 @@ export function Contact() {
               {["Identity", "Campaigns", "Print", "Motion"].map((w) => (
                 <span key={w} style={{ padding: 0 }}>
                   {w}
-                  <Mark a="#151413" />
+                  <Mark a="#151413" b="#EE6C33" />
                 </span>
               ))}
             </span>
