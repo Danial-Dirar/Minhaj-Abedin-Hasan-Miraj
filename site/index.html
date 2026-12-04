@@ -66,9 +66,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .rings .spin--rev{animation-direction:reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 
-.mark{position:absolute;z-index:2;left:calc(var(--u)*34);top:calc(var(--u)*92);display:flex;margin:0;
+.mark{position:absolute;z-index:2;left:calc(var(--u)*40);top:calc(var(--u)*128);display:flex;margin:0;
   font-family:var(--display);font-weight:820;font-stretch:125%;font-variation-settings:"wdth" 125;
-  font-size:calc(var(--u)*336);line-height:.78;letter-spacing:-.05em;color:var(--orange);white-space:nowrap;user-select:none}
+  font-size:calc(var(--u)*300);line-height:.78;letter-spacing:-.05em;color:var(--orange);white-space:nowrap;user-select:none}
 .mark .ch{display:block;overflow:hidden;padding:0 .02em .06em}
 .mark .ch i{display:block;font-style:normal}
 .mark--outline{z-index:4;color:transparent;-webkit-text-stroke:calc(var(--u)*1.6) var(--orange);pointer-events:none}
@@ -151,19 +151,19 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .now__head b{display:block;font-size:calc(var(--u)*15);font-weight:600}
 .now__head span{color:var(--stone)}
 .now__card{position:relative;display:block;height:calc(var(--u)*196);border-radius:calc(var(--u)*12);overflow:hidden;background:var(--ink)}
-.now__card svg.dieline{position:absolute;inset:0;width:100%;height:100%;transition:transform .8s var(--ease)}
+.now__card svg.dieline{position:absolute;left:0;top:0;width:100%;height:80%;transition:transform .8s var(--ease)}
 .now__card:hover svg.dieline{transform:scale(1.08) rotate(-2deg)}
 .dieline .cut{fill:none;stroke:var(--mist);stroke-width:1.2;stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
 .dieline .fold{fill:none;stroke:var(--orange);stroke-width:1.1;stroke-dasharray:4 4;opacity:0}
-.dieline .panel{fill:var(--orange);opacity:0}
+.dieline .flap{fill:var(--orange);opacity:0}
 .dieline .glyph{opacity:0}
 .now__card.is-drawn .cut{animation:draw 2.4s .2s var(--ease) forwards}
 .now__card.is-drawn .fold{animation:fadeIn .6s 1.9s forwards}
-.now__card.is-drawn .panel{animation:panel .8s 2.2s var(--ease) forwards}
+.now__card.is-drawn .flap{animation:flap .8s 2.2s var(--ease) forwards}
 .now__card.is-drawn .glyph{animation:fadeIn .6s 2.6s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes fadeIn{to{opacity:1}}
-@keyframes panel{to{opacity:.92}}
+@keyframes flap{to{opacity:.92}}
 .now__go{position:absolute;right:calc(var(--u)*12);top:calc(var(--u)*12);display:grid;place-items:center;width:calc(var(--u)*40);height:calc(var(--u)*40);border-radius:50%;background:rgba(242,239,234,.16);color:var(--mist);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:transform .5s var(--ease),background-color .3s}
 .now__card:hover .now__go{transform:rotate(45deg);background:var(--orange);color:var(--ink)}
 .now__go svg{width:calc(var(--u)*14)}
@@ -409,7 +409,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .hello .txt{display:none}.hello .ico{display:block}
   .clock{display:none}
   .stage{order:1;inset:auto;height:calc(var(--u)*470);margin:calc(var(--u)*14) calc(var(--u)*-16) 0;overflow:hidden}
-  .mark{left:calc(var(--u)*10);top:calc(var(--u)*14);font-size:calc(var(--u)*100)}
+  .mark{left:calc(var(--u)*12);top:calc(var(--u)*16);font-size:calc(var(--u)*84)}
   .rings{width:calc(var(--u)*560);height:calc(var(--u)*560);left:calc(var(--u)*-85);top:calc(var(--u)*-150)}
   .photo{left:calc(var(--u)*30);top:calc(var(--u)*34);width:calc(var(--u)*400)}
   .plate{left:calc(var(--u)*70);top:calc(var(--u)*300);width:calc(var(--u)*260);height:calc(var(--u)*56);gap:calc(var(--u)*12)}
@@ -469,7 +469,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .statement h2 .w{--f:1!important}
   .clients span{transform:none;opacity:1}
   .contact h2 .ln i{transform:none}
-  .dieline .cut{stroke-dashoffset:0}.dieline .fold,.dieline .glyph{opacity:1}.dieline .panel{opacity:.92}
+  .dieline .cut{stroke-dashoffset:0}.dieline .fold,.dieline .glyph{opacity:1}.dieline .flap{opacity:.92}
   .now__meta .track i{transform:none}
   .rings .draw{stroke-dashoffset:0}
   .jobs-wrap .prog{transform:scaleY(1)}
@@ -564,7 +564,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     <div class="now__head"><div>Now at<b>Divergent Technologies</b></div><span>[2025 to now]</span></div>
     <a class="now__card" href="#experience" aria-label="Current role: Senior Graphic Designer at Divergent Technologies. Read experience">
       <svg class="dieline" viewBox="0 0 283 196" aria-hidden="true">
-        <rect class="panel" x="107" y="58" width="56" height="70"/>
+        <rect class="flap" x="107" y="58" width="56" height="70"/>
         <path class="cut" style="--len:1100" d="M51 58h56V30l8-10h40l8 10v28h56v70h-56v28l-8 10h-40l-8-10v-28H51l-6-6V64z M219 58h18l6 8v54l-6 8h-18"/>
         <path class="fold" d="M107 58v70M163 58v70M219 58v70M107 58h56M107 128h56"/>
         <g class="glyph" transform="translate(120 80)"><path d="M0 26 7.5 2 15 26z" fill="#151413"/><path d="M12 26 19.5 6 27 26z" fill="#F2EFEA"/></g>
@@ -664,7 +664,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <div class="num"><span data-count="6" data-late>0</span></div>
       <small>Tools, every day</small>
       <div class="badge" aria-hidden="true">
-        <svg class="txt" viewBox="0 0 150 150"><defs><path id="circ" d="M75 75m-60 0a60 60 0 1 1 120 0a60 60 0 1 1-120 0"/></defs><text><textPath href="#circ">Photoshop • Illustrator • After Effects • Lightroom • Figma • XD •</textPath></text></svg>
+        <svg class="txt" viewBox="0 0 150 150"><defs><path id="circ" d="M75 75m-60 0a60 60 0 1 1 120 0a60 60 0 1 1-120 0"/></defs><text textLength="370" lengthAdjust="spacing"><textPath href="#circ" textLength="370">Since 2016 • Packaging • Print • Motion •</textPath></text></svg>
         <span class="core"><svg viewBox="0 0 34 26"><path d="M1 25 9.5 1 18 25z" fill="#151413"/><path d="M15 25 23.5 4 32 25z" fill="#F2EFEA"/></svg></span>
       </div>
       <p class="note">Photoshop, Illustrator, After Effects, Lightroom, Figma and XD. Plus video editing and print layout.</p>
