@@ -1,0 +1,6 @@
+# Local build output: Vercel builds the site itself.
+.next
+out
+node_modules
+# Local secrets (vercel link writes a VERCEL_OIDC_TOKEN here)
+.env*
